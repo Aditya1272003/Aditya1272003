@@ -1,6 +1,6 @@
 # Hi, I'm Aditya Agrawal 👋
 
-Founder of Fluentra, Paisa & City Code Nagar — building education platforms.
+Founder of Fluentra, Paisa City and Code Nagar — building education platforms.
 
 ## What I'm building
 
