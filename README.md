@@ -1,10 +1,15 @@
-- 👋 Hi, I’m @Aditya1272003
-- 👀 I’m interested in ... programming and graphic design
-- 🌱 I’m currently learning ... christ university bangalore
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...aditya.agrawal1272003@gmail.com
+# Hi, I'm Aditya Agrawal 👋
 
-<!---
-Aditya1272003/Aditya1272003 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Founder of Fluentra, Paisa & City Code Nagar — building education platforms.
+
+## What I'm building
+
+- Education platforms and learning tools
+- Developer resources and open-source experiments
+- [developer-resource-hub](https://github.com/Aditya1272003/developer-resource-hub) — curated developer resources
+- [gst-three-way-recon](https://github.com/Aditya1272003/gst-three-way-recon)
+- [mcp-doctor](https://github.com/Aditya1272003/mcp-doctor)
+
+## Interests
+
+Programming, graphic design, and building products for learners.
